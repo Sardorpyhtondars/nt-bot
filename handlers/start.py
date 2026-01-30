@@ -3,8 +3,8 @@ from aiogram.filters import Command
 from aiogram.fsm.context import FSMContext
 from aiogram.types import ReplyKeyboardRemove
 
-from keybaords.default.user import share_contact, share_location, user_main_menu
-from keybaords.inline.user import languages
+from keyboards.default.user import share_contact, share_location, user_main_menu
+from keyboards.inline.user import languages
 from states.user import RegisterState
 from utils.queries.users import get_user, add_user
 
